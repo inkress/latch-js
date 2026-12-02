@@ -2,7 +2,7 @@
 
 Latch browser SDK: reads feature flags for a signed-in user.
 
-[Latch](https://latch.inkress.com) is feature flags you can hand to the whole team.
+[Latch](https://latchit.dev) is feature flags you can hand to the whole team.
 
 ## Install
 
