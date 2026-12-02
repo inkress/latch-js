@@ -54,5 +54,5 @@ export interface LatchJsOptions {
   readonly onError?: (error: Error) => void;
 }
 
-export const DEFAULT_BASE_URL = "https://latch-edge.inkress.com";
+export const DEFAULT_BASE_URL = "https://edge.latchit.dev";
 export const SIGNED_CONTEXT_HEADER = "x-latch-signed-context";
